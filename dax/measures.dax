@@ -1,0 +1,130 @@
+// ============================================================================
+//  Billing Analytics Dashboard — DAX measures reference
+// ============================================================================
+//  Create each of these in Power BI Desktop:
+//    Report view > Modeling > New measure  (paste one definition at a time)
+//  Store them in a dedicated "_Measures" table for tidiness (recommended).
+//
+//  Model assumptions (see docs/data-model.md):
+//    - Fact table:      Invoices  (grain = one row per invoice)
+//    - Dimensions:      Customers, Calendar
+//    - Calendar[Date]  is marked as a Date Table
+//    - Active relationship: Calendar[Date] 1 --- * Invoices[invoice_date]
+//    - Customers[customer_id] 1 --- * Invoices[customer_id]
+//
+//  Currency measures assume Invoices[amount] is a decimal.
+// ============================================================================
+
+
+// ----------------------------------------------------------------------------
+// 1. Total Billed
+//    Gross amount invoiced in the current filter context.
+// ----------------------------------------------------------------------------
+Total Billed =
+SUM ( Invoices[amount] )
+
+
+// ----------------------------------------------------------------------------
+// 2. Total Overdue
+//    Amount on invoices whose status is "Overdue".
+//    (Status is set in the source; an unpaid invoice past its due date.)
+// ----------------------------------------------------------------------------
+Total Overdue =
+CALCULATE (
+    SUM ( Invoices[amount] ),
+    Invoices[status] = "Overdue"
+)
+
+
+// ----------------------------------------------------------------------------
+// 3. % Overdue
+//    Overdue amount as a share of total billed. DIVIDE guards against /0.
+// ----------------------------------------------------------------------------
+% Overdue =
+DIVIDE (
+    [Total Overdue],
+    [Total Billed]
+)
+// Format this measure as Percentage (0.0%) in the Measure tools ribbon.
+
+
+// ----------------------------------------------------------------------------
+// 4. DSO — Days Sales Outstanding
+//    A/R-style approximation over the visible period:
+//        (Outstanding receivables / Total billed) * days in period
+//    "Outstanding" = amount not yet paid (status Overdue or Pending).
+//    Days-in-period is derived from the Calendar selection so the measure
+//    responds correctly to month / quarter / year slicers.
+// ----------------------------------------------------------------------------
+DSO =
+VAR Outstanding =
+    CALCULATE (
+        SUM ( Invoices[amount] ),
+        Invoices[status] IN { "Overdue", "Pending" }
+    )
+VAR Billed = [Total Billed]
+VAR DaysInPeriod =
+    CALCULATE (
+        DISTINCTCOUNT ( 'Calendar'[Date] ),
+        ALLSELECTED ( 'Calendar' )
+    )
+RETURN
+    DIVIDE ( Outstanding, Billed ) * DaysInPeriod
+
+
+// ----------------------------------------------------------------------------
+// 5. YoY Billing Growth %
+//    Growth in Total Billed vs. the same period last year.
+//    Requires a marked Date table (Calendar) for SAMEPERIODLASTYEAR.
+// ----------------------------------------------------------------------------
+Total Billed LY =
+CALCULATE (
+    [Total Billed],
+    SAMEPERIODLASTYEAR ( 'Calendar'[Date] )
+)
+
+YoY Billing Growth % =
+VAR Current = [Total Billed]
+VAR Prior = [Total Billed LY]
+RETURN
+    DIVIDE ( Current - Prior, Prior )
+// Format as Percentage (0.0%). Blank in periods with no prior-year data.
+
+
+// ----------------------------------------------------------------------------
+// 6. Top 10 Customers by Overdue Amount
+//    Boolean-style flag measure: returns 1 when the customer in context ranks
+//    in the top 10 by overdue amount, else 0. Use it as a visual-level filter
+//    (keep rows where the measure = 1) on a customer table/bar chart sorted by
+//    [Total Overdue] descending.
+// ----------------------------------------------------------------------------
+Customer Overdue Rank =
+IF (
+    HASONEVALUE ( Customers[customer_id] ),
+    RANKX (
+        ALLSELECTED ( Customers[customer_id] ),
+        [Total Overdue],
+        ,
+        DESC,
+        Dense
+    )
+)
+
+Is Top 10 Overdue Customer =
+IF ( [Customer Overdue Rank] <= 10, 1, 0 )
+
+
+// ----------------------------------------------------------------------------
+//  Optional supporting measures (handy for cards / titles)
+// ----------------------------------------------------------------------------
+Invoice Count =
+COUNTROWS ( Invoices )
+
+Avg Days Overdue =
+AVERAGE ( Invoices[Days Overdue] )
+
+Total Paid =
+CALCULATE (
+    SUM ( Invoices[amount] ),
+    Invoices[status] = "Paid"
+)

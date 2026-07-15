@@ -1,0 +1,151 @@
+customer_id,customer_name,segment,region,signup_date
+C0001,"rodriguez, figueroa and sanchez",Mid-Market,North America,2023-02-15
+C0002,"Garcia, Yang and Gardner",SMB,EMEA,2025-01-16
+C0003,Johnson-Davis,Enterprise,North America,2023-07-10
+C0004,"Guzman, Hoffman and Baldwin",SMB,North America,2025-07-07
+C0005,"Barnes, Cole and Ramirez",SMB,North America,2022-07-24
+C0006,Wolfe LLC,SMB,North America,2023-09-18
+C0007,Lewis LLC,Mid-Market,North America,2022-12-19
+C0008,james llc,Mid-Market,North America,2023-12-30
+C0009,"BAKER, WILLIAMS AND STEVENS",Enterprise,North America,2023-01-23
+C0010,Miller-Carter,SMB,,2025-03-16
+C0011,"Mcclure, Ward and Lee",Mid-Market,EMEA,2022-10-30
+C0012,Stanley LLC,Enterprise,North America,2022-11-14
+C0013,Delacruz Group,Mid-Market,,2023-09-18
+C0014,REID-DIAZ,Mid-Market,EMEA,2024-02-09
+C0015,CLARK-ADAMS,SMB,North America,2025-06-09
+C0016,"jones, reid and ferguson",SMB,North America,2023-07-29
+C0017,  Ford LLC ,Mid-Market,North America,2025-04-03
+C0018,"Hawkins, Cohen and Cameron",SMB,North America,2022-10-08
+C0019,underwood llc,Mid-Market,,2024-03-28
+C0020,  Jones-Gentry ,Mid-Market,,2024-12-11
+C0021,"Edwards, Rios and Foster",Enterprise,EMEA,2025-04-07
+C0022,Thomas-Taylor,Mid-Market,APAC,2024-12-02
+C0023,"  Baker, Richards and Hurst ",SMB,North America,2024-03-25
+C0024,Robinson-Bright,SMB,North America,2024-09-12
+C0025,Davis-Williams,Enterprise,North America,2022-12-31
+C0026,Burton Ltd,SMB,LATAM,2024-04-29
+C0027,"Brown, James and Ferrell",SMB,North America,2024-10-12
+C0028,Maddox-Valencia,SMB,EMEA,2022-07-31
+C0029,"Le, Maldonado and Herrera",SMB,North America,2023-09-01
+C0030,"PETERSON, CARTER AND MOORE",SMB,North America,2022-07-19
+C0031,"Liu, Baker and Mason",SMB,EMEA,2023-04-17
+C0032,"  Gaines, Harrell and Evans ",SMB,,2025-04-01
+C0033,"Lynch, Hernandez and Farmer",Enterprise,EMEA,2024-10-28
+C0034,"Sellers, George and Burns",Enterprise,North America,2023-01-03
+C0035,koch-decker,Mid-Market,EMEA,2023-11-03
+C0036,Brown PLC,Mid-Market,North America,2022-11-13
+C0037,Dennis Inc,SMB,,2024-10-18
+C0038,anderson group,SMB,EMEA,2024-11-14
+C0039,baker plc,Enterprise,APAC,2024-05-01
+C0040,hickman ltd,Mid-Market,EMEA,2025-06-19
+C0041,Marquez Group,Mid-Market,EMEA,2025-05-22
+C0042,"  Brooks, Lam and Hayes ",SMB,North America,2023-08-03
+C0043,Brown Inc,SMB,LATAM,2025-01-12
+C0044,"HALL, ROBINSON AND JONES",Mid-Market,North America,2025-03-20
+C0045,PEREZ INC,Enterprise,LATAM,2023-12-09
+C0046,Palmer LLC,SMB,North America,2025-05-18
+C0047,Lewis-Anderson,Mid-Market,North America,2024-12-17
+C0048,"Kennedy, Mueller and Aguirre",SMB,North America,2023-05-05
+C0049,Davis Group,SMB,North America,2024-01-15
+C0050,  Jenkins-Shields ,Mid-Market,North America,2022-10-06
+C0051,"Valdez, Lucas and Brown",Enterprise,EMEA,2023-12-23
+C0052,wright and sons,SMB,North America,2024-10-24
+C0053,taylor-white,SMB,EMEA,2024-07-01
+C0054,Baxter Inc,SMB,North America,2024-06-01
+C0055,"Garcia, Pearson and Fernandez",SMB,LATAM,2022-08-05
+C0056,House and Sons,SMB,North America,2023-03-29
+C0057,Tucker-Lewis,SMB,North America,2024-03-27
+C0058,Martin Inc,Mid-Market,EMEA,2024-03-11
+C0059,HOUSE-GLOVER,Mid-Market,North America,2023-09-30
+C0060,Horton-Cross,SMB,North America,2024-11-23
+C0061,"Higgins, Moore and Phillips",Mid-Market,EMEA,2022-10-12
+C0062,"  Fitzgerald, Brown and Edwards ",SMB,North America,2022-09-29
+C0063,"woods, calhoun and schmidt",Enterprise,North America,2022-10-10
+C0064,"miller, lopez and larson",SMB,North America,2025-05-27
+C0065,Powell PLC,SMB,,2023-07-31
+C0066,"WHEELER, HARVEY AND BARNES",Enterprise,EMEA,2025-01-05
+C0067,"Mills, Donovan and Harris",Enterprise,APAC,2023-11-14
+C0068,baker and sons,Enterprise,APAC,2025-05-22
+C0069,"Evans, Stewart and Walton",SMB,,2022-11-03
+C0070,Ellis PLC,SMB,North America,2022-12-16
+C0071,Medina PLC,SMB,APAC,2023-08-29
+C0072,Mahoney Inc,SMB,LATAM,2023-07-28
+C0073,mitchell-kim,Mid-Market,EMEA,2024-11-03
+C0074,"Turner, Riggs and Roman",SMB,,2024-10-12
+C0075,CONTRERAS PLC,SMB,EMEA,2023-10-22
+C0076,"Garcia, Humphrey and Baker",Mid-Market,EMEA,2022-12-27
+C0077,"TRAN, NELSON AND JACOBS",SMB,,2023-12-28
+C0078,Watts LLC,SMB,EMEA,2024-09-06
+C0079,King-Odonnell,SMB,,2022-09-30
+C0080,Walters LLC,SMB,EMEA,2022-09-20
+C0081,Cook and Sons,SMB,EMEA,2025-03-29
+C0082,Martin-Ramos,Enterprise,North America,2024-05-08
+C0083,"Smith, Jones and Ware",SMB,,2023-03-02
+C0084,"Johnson, Wood and Tran",SMB,North America,2024-05-11
+C0085,Williams LLC,SMB,EMEA,2022-09-13
+C0086,clark-wright,Enterprise,North America,2022-12-20
+C0087,Deleon-Henson,SMB,LATAM,2024-04-05
+C0088,"brady, frost and young",Enterprise,North America,2023-03-23
+C0089,Keith Inc,Mid-Market,EMEA,2023-04-18
+C0090,"MIDDLETON, PATTON AND JENKINS",Enterprise,EMEA,2025-05-19
+C0091,"Cochran, Adams and Cobb",Mid-Market,North America,2022-12-28
+C0092,BRENNAN-GARRISON,Enterprise,North America,2023-06-24
+C0093,velasquez group,SMB,EMEA,2024-01-08
+C0094,hoover-savage,Mid-Market,EMEA,2023-06-25
+C0095,Keller Group,Mid-Market,North America,2023-12-05
+C0096,LIN-RASMUSSEN,Enterprise,APAC,2023-09-20
+C0097,MAY-ROSS,SMB,North America,2024-10-23
+C0098,crosby-wilson,Mid-Market,EMEA,2023-08-23
+C0099,Carpenter LLC,Mid-Market,EMEA,2022-09-11
+C0100,Carlson LLC,SMB,North America,2023-11-13
+C0101,Obrien-Dixon,Enterprise,EMEA,2024-03-03
+C0102,"LEE, WILLIAMS AND GRAHAM",Mid-Market,North America,2024-09-28
+C0103,"Mcdaniel, Bentley and Mclaughlin",SMB,APAC,2023-05-16
+C0104,reynolds-rush,Enterprise,APAC,2023-12-08
+C0105,"Edwards, Charles and Cortez",SMB,North America,2023-10-23
+C0106,"Parker, Ortiz and Powell",Enterprise,North America,2023-10-16
+C0107,"Martinez, Fisher and Bentley",SMB,LATAM,2025-05-31
+C0108,"Orr, Gilbert and Turner",Enterprise,APAC,2024-11-11
+C0109,  Torres and Sons ,SMB,EMEA,2024-05-11
+C0110,"Lawson, Morris and Ramos",Enterprise,APAC,2025-05-28
+C0111,Dixon Ltd,Mid-Market,,2023-04-03
+C0112,"Miller, Robertson and Schultz",SMB,APAC,2023-12-16
+C0113,Cardenas and Sons,SMB,APAC,2025-05-24
+C0114,walker-gonzalez,SMB,APAC,2022-08-20
+C0115,  Sanchez Group ,SMB,North America,2025-02-17
+C0116,gibson ltd,Enterprise,LATAM,2024-12-24
+C0117,Higgins Group,Mid-Market,North America,2024-08-19
+C0118,SANCHEZ-DOUGLAS,SMB,LATAM,2022-07-22
+C0119,Osborne and Sons,Enterprise,,2023-04-13
+C0120,"Holmes, Williams and Wright",SMB,North America,2023-01-18
+C0121,Anderson-Marshall,Mid-Market,North America,2024-10-16
+C0122,"Larson, Dodson and Vance",SMB,North America,2025-02-19
+C0123,"MCCLAIN, SIMMONS AND MEADOWS",SMB,EMEA,2024-06-05
+C0124,Manning Group,Enterprise,EMEA,2024-06-12
+C0125,  Walton-Larsen ,Mid-Market,EMEA,2023-09-17
+C0126,"  Washington, Allen and Gonzales ",SMB,EMEA,2023-09-30
+C0127,Nelson LLC,SMB,APAC,2024-10-30
+C0128,Taylor and Sons,SMB,North America,2024-02-29
+C0129,"HERNANDEZ, LEWIS AND PERRY",SMB,North America,2023-12-10
+C0130,"Owens, Brown and Wall",SMB,LATAM,2024-03-10
+C0131,"  Shah, Smith and Gilmore ",Enterprise,EMEA,2024-12-24
+C0132,woods-bender,SMB,North America,2023-10-20
+C0133,Castaneda-Ashley,SMB,EMEA,2024-04-24
+C0134,"adkins, payne and morrison",SMB,North America,2023-06-21
+C0135,Robinson-Graham,SMB,LATAM,2022-08-28
+C0136,Rogers-Shelton,SMB,North America,2024-04-02
+C0137,"Martin, Mcdonald and Anderson",Mid-Market,North America,2025-03-06
+C0138,"johnson, long and elliott",Mid-Market,EMEA,2022-08-25
+C0139,day and sons,SMB,North America,2024-06-30
+C0140,WILLIAMS GROUP,SMB,APAC,2023-12-04
+C0141,gibson llc,SMB,EMEA,2024-02-22
+C0142,walton-decker,Mid-Market,,2023-08-09
+C0143,Ruiz Ltd,Mid-Market,North America,2024-10-28
+C0144,Cooke LLC,Mid-Market,North America,2023-06-27
+C0145,"Jones, Bernard and Williams",SMB,LATAM,2022-08-31
+C0146,Gonzalez Inc,SMB,North America,2025-03-05
+C0147,Allen Group,SMB,APAC,2025-05-18
+C0148,Elliott and Sons,Enterprise,EMEA,2024-07-05
+C0149,"Scott, Wood and Obrien",Enterprise,EMEA,2023-01-07
+C0150,Oconnell Inc,SMB,APAC,2024-12-28
